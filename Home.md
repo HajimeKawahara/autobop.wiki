@@ -1,1 +1,1 @@
-Welcome to the autobop wiki!
+Wiki
